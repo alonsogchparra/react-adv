@@ -1,0 +1,62 @@
+[
+  {
+    "type": "input",
+    "name": "firstName",
+    "placeholder": "Alonso",
+    "label": "First Name",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      },
+      {
+        "type": "minLength",
+        "value": 5
+      }
+    ]
+  },
+  {
+    "type": "input",
+    "name": "lastName",
+    "placeholder": "Parra",
+    "label": "Last Name",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      }
+    ]
+  },
+  {
+    "type": "email",
+    "name": "email",
+    "placeholder": "alonso.parra@example.com",
+    "label": "Email",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      },
+      {
+        "type": "email"
+      }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "favoriteGame",
+    "placeholder": "Select your favorite game",
+    "label": "Favorite Game",
+    "value": "",
+    "options": [
+      { "id": 1, "value": "super-smash", "label": "Super Smash" },
+      { "id": 2, "value": "zelda", "label": "Zelda" },
+      { "id": 3, "value": "mario-kart", "label": "Mario Kart" }
+    ],
+    "validations": [
+      {
+        "type": "required"
+      }
+    ]
+  }
+]

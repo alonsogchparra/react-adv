@@ -1,6 +1,6 @@
 import { FormEvent } from 'react';
-import '../styles/styles.css';
 import { useForm } from '../hooks/useForm';
+import '../styles/styles.css';
 
 export const RegisterPage = () => {
   const {
